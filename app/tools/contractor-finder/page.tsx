@@ -11,12 +11,12 @@ const URL = "https://fedtalentusa.com/tools/contractor-finder";
 export const metadata: Metadata = {
   title: "Contractor Finder: Search Federal Contractors by State, Agency & Industry",
   description:
-    "Filter the 1,000 largest U.S. federal contractors by state, agency, NAICS code, PSC code or set-aside status — ranked by real FY2025 contract obligations from USAspending.gov.",
+    "Filter 988 ranked U.S. federal contractors by state, agency, NAICS code, PSC code or set-aside status — ranked by real FY2025 contract obligations from USAspending.gov.",
   alternates: { canonical: URL },
   openGraph: {
     title: "Contractor Finder | FedTalentUSA",
     description:
-      "Filter the 1,000 largest U.S. federal contractors by state, agency, NAICS code, PSC code or set-aside status.",
+      "Filter 988 ranked U.S. federal contractors by state, agency, NAICS code, PSC code or set-aside status.",
     url: URL,
     siteName: "FedTalentUSA",
     type: "website",
@@ -138,7 +138,7 @@ export default async function ContractorFinderPage() {
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-700">
           <li>
-            Covers the site&apos;s Top 1,000 contractors only (FY2025
+            Covers the site&apos;s 988 ranked contractors only (FY2025
             ranking) — not the whole SAM database.
           </li>
           <li>
@@ -146,7 +146,7 @@ export default async function ContractorFinderPage() {
             not headquarters state. HQ state is shown separately.
           </li>
           <li>
-            Set-aside lists undercount: 198 of the 1,000 companies have no
+            Set-aside lists undercount: some ranked companies have no
             business-type flags on file, so they never appear under any
             set-aside filter.
           </li>

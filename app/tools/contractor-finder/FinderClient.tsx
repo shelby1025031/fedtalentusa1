@@ -53,12 +53,12 @@ function FinderGuidance() {
           What this finder is
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-600">
-          This finder filters the site&apos;s Top 1,000 federal contractors,
+          This finder filters the site&apos;s 988 ranked federal contractors,
           ranked by their prime contract obligations in FY2025. It lets you
           slice that ranking — by where the work was performed, which agency
           bought it, what industry it falls under, or set-aside status — and
           then open any company for its full profile. It is not a search of
-          the whole SAM database: only the 1,000 companies in this ranking
+          the whole SAM database: only the 988 companies in this ranking
           can appear here.
         </p>
       </div>
@@ -171,7 +171,7 @@ function FinderGuidance() {
         </h2>
         <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-700">
           <li>
-            Covers the site&apos;s Top 1,000 contractors only (FY2025
+            Covers the site&apos;s 988 ranked contractors only (FY2025
             ranking) — not the whole SAM database.
           </li>
           <li>
@@ -180,7 +180,7 @@ function FinderGuidance() {
             separately.
           </li>
           <li>
-            Set-aside lists undercount: 198 of the 1,000 companies have no
+            Set-aside lists undercount: some ranked companies have no
             business-type flags on file, so they never appear under any
             set-aside filter.
           </li>
@@ -230,7 +230,7 @@ function FinderGuidance() {
             <span className="font-medium text-slate-900">
               8(a) program participant
             </span>{" "}
-            to see the 8(a) companies in the Top 1,000.
+            to see the 8(a) companies in the ranking.
           </li>
         </ul>
       </div>
@@ -424,7 +424,7 @@ export default function FinderClient({
         </button>
       </div>
       <p className="mt-3 text-xs text-slate-500">
-        Top 1,000 only — FY2025 ranking; State = place of performance.
+        Ranked profiles only — FY2025 ranking; State = place of performance.
       </p>
 
       {filtered.length === 0 ? (

@@ -5,12 +5,12 @@ import { AUTHOR } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "About FedTalentUSA",
   description:
-    "FedTalentUSA ranks the 1,000 largest U.S. federal contractors using official USAspending.gov data. Read how the ranking is built and what its limits are.",
+    "FedTalentUSA ranks 988 U.S. federal contractor profiles using official USAspending.gov data. Read how the ranking is built and what its limits are.",
   alternates: { canonical: "https://fedtalentusa.com/about" },
   openGraph: {
     title: "About FedTalentUSA",
     description:
-      "How the top-1,000 federal contractor ranking is built from official USAspending.gov data.",
+      "How the federal contractor ranking is built from official USAspending.gov data.",
     url: "https://fedtalentusa.com/about",
     siteName: "FedTalentUSA",
     type: "website",
@@ -30,7 +30,7 @@ export default function AboutPage() {
     <section className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="text-3xl font-bold text-slate-900">About FedTalentUSA</h1>
       <p className="mt-4 leading-relaxed text-slate-700">
-        FedTalentUSA ranks the 1,000 largest contractors to the United States
+        FedTalentUSA ranks 988 contractor profiles covering the largest contractors to the United States
         federal government by actual contract obligations, using official data
         from{" "}
         <a
@@ -49,11 +49,14 @@ export default function AboutPage() {
       <h2 className="mt-8 text-xl font-bold text-slate-900">How the ranking works</h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-slate-700">
         <li>
-          <strong>Totals are contract obligations.</strong> Each company&apos;s
-          yearly total is the sum of all federal contract obligations across
-          every USAspending recipient record belonging to that company
-          (parent and child records combined), not a single subsidiary&apos;s
-          figure.
+          <strong>Totals are contract obligations.</strong> Profiles are
+          built from the 1,000 largest USAspending recipient records by
+          FY2025 obligations. Where the same company appears under several
+          recipient records (different UEIs) — Lockheed Martin, BAE Systems
+          and Leidos — those records are rolled up into one profile, showing
+          the primary record&apos;s UEI and headquarters; the rollup is why
+          1,000 records produce 988 profiles. Other companies appear as
+          their single recipient record.
         </li>
         <li>
           <strong>Ranked by FY2025.</strong> Companies are ordered by their
@@ -83,7 +86,7 @@ export default function AboutPage() {
         USAspending records reflect what agencies report. Company names,
         headquarters locations and business classifications appear as listed
         in those records and may be missing for some companies. Rankings cover
-        the top 1,000 contractors by FY2025 obligations; smaller contractors
+        contractors ranked here by FY2025 obligations; smaller contractors
         are not profiled. This site is not affiliated with or endorsed by the
         U.S. government.
       </p>

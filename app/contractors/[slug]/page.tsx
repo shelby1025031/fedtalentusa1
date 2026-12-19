@@ -9,8 +9,11 @@ import {
   formatUSD,
   getContractor,
   getIndex,
+  getSiteStats,
   type SplitEntry,
 } from "@/lib/data";
+import { buildAnalysis } from "@/lib/analysis";
+import AnalysisSection from "./AnalysisSection";
 
 export const dynamicParams = false;
 
@@ -35,7 +38,7 @@ export async function generateMetadata({
   const title = `${name} Federal Contracts & Awards`;
   const description =
     `${name} received ${formatUSD(fy2025)} in federal contract obligations ` +
-    `in FY2025${rank ? ` (rank #${rank} of 1,000)` : ""}` +
+    `in FY2025${rank ? ` (rank #${rank} of ${index.length.toLocaleString("en-US")})` : ""}` +
     `${topAgency ? `. Top agency: ${topAgency}.` : "."} ` +
     `See its yearly trend, agency/state/industry splits and contract awards.`;
   const url = `https://fedtalentusa.com/contractors/${slug}`;
@@ -113,7 +116,9 @@ export default async function ContractorPage({
   const c = await getContractor(slug);
   if (!c) notFound();
   const index = await getIndex();
+  const stats = await getSiteStats();
   const rank = index.find((e) => e.slug === slug)?.rank ?? null;
+  const analysis = buildAnalysis(c, rank, index, stats.fy2025_total);
   const name = displayCompanyName(c.name);
   const hq = displayHQ(c);
   const fy2025 = c.years["2025"] ?? 0;
@@ -187,7 +192,7 @@ export default async function ContractorPage({
       <p className="mt-2 text-slate-600">
         {rank ? (
           <>
-            Rank <strong className="text-slate-900">#{rank}</strong> of 1,000 by
+            Rank <strong className="text-slate-900">#{rank}</strong> of {index.length.toLocaleString("en-US")} by
             FY2025 federal contract value
           </>
         ) : (
@@ -206,6 +211,8 @@ export default async function ContractorPage({
           sub={topAgency ? formatUSD(topAgency.amount) : undefined}
         />
       </div>
+
+      <AnalysisSection analysis={analysis} />
 
       <h2 className="mt-10 text-2xl font-bold text-slate-900">Company profile</h2>
       <dl className="mt-4 divide-y divide-slate-100 rounded-lg border border-slate-200 text-sm">

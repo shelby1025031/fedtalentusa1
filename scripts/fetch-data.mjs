@@ -61,6 +61,45 @@ console.log(
     `psc=${psc.length} awards=${awards.length}`,
 );
 
+
+// ---- OPTIONAL duplicate-entity merge (user-approved groups only) ----
+// Reads merge-groups.json beside this script. Member recipient rows are
+// folded into the primary: year totals summed, splits merged by name+code,
+// awards concatenated. Primary keeps its slug/UEI/HQ. Redirects for member
+// slugs live in next.config.ts (generated from the same JSON — keep in sync).
+const mergeGroups = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "merge-groups.json"), "utf-8"),
+).groups;
+const memberToPrimary = new Map();
+for (const g of mergeGroups) {
+  for (const slug of g.member_slugs) {
+    if (slug !== g.primary_slug) memberToPrimary.set(slug, g.primary_slug);
+  }
+}
+const slugByRecipient = new Map(contractors.map((c) => [c.recipient_id, c.slug]));
+const recipientBySlug = new Map(contractors.map((c) => [c.slug, c.recipient_id]));
+function primaryRecipientId(recipientId) {
+  const slug = slugByRecipient.get(recipientId);
+  const primarySlug = slug ? memberToPrimary.get(slug) : undefined;
+  return primarySlug ? recipientBySlug.get(primarySlug) ?? recipientId : recipientId;
+}
+// Re-key years/splits/awards onto the primary recipient.
+for (const y of years) y.contractor_id = primaryRecipientId(y.contractor_id);
+for (const rows of [agencies, states, naics, psc, awards]) {
+  for (const r of rows) r.contractor_id = primaryRecipientId(r.contractor_id);
+}
+// Sum duplicate year rows created by the re-key.
+const yearSum = new Map();
+for (const y of years) {
+  const key = `${y.contractor_id}|${y.fiscal_year}`;
+  if (yearSum.has(key)) yearSum.get(key).total_amount = Number(yearSum.get(key).total_amount) + Number(y.total_amount);
+  else yearSum.set(key, y);
+}
+years.length = 0; years.push(...yearSum.values());
+// Drop member contractor rows so they get no page/index entry.
+const mergedContractors = contractors.filter((c) => !memberToPrimary.has(c.slug));
+console.log(`Merge: ${contractors.length} -> ${mergedContractors.length} contractors`);
+
 const yearsBy = new Map();
 for (const y of years) {
   if (!yearsBy.has(y.contractor_id)) yearsBy.set(y.contractor_id, {});
@@ -68,14 +107,16 @@ for (const y of years) {
 }
 
 function splitsFor(rows, contractorId) {
-  return rows
-    .filter((r) => r.contractor_id === contractorId && r.fiscal_year === 2025)
-    .map((r) => ({
-      name: r.agency_name ?? r.state_name ?? r.naics_title ?? r.psc_title,
-      code: r.agency_code ?? r.state_code ?? r.naics_code ?? r.psc_code ?? null,
-      amount: Number(r.amount),
-    }))
-    .sort((a, b) => b.amount - a.amount);
+  const byKey = new Map();
+  for (const r of rows) {
+    if (r.contractor_id !== contractorId || r.fiscal_year !== 2025) continue;
+    const name = r.agency_name ?? r.state_name ?? r.naics_title ?? r.psc_title;
+    const code = r.agency_code ?? r.state_code ?? r.naics_code ?? r.psc_code ?? null;
+    const key = `${name}|${code ?? ""}`;
+    if (byKey.has(key)) byKey.get(key).amount += Number(r.amount);
+    else byKey.set(key, { name, code, amount: Number(r.amount) });
+  }
+  return [...byKey.values()].sort((a, b) => b.amount - a.amount);
 }
 
 const awardsBy = new Map();
@@ -102,7 +143,7 @@ for (const list of awardsBy.values()) {
 }
 
 // Rank by FY2025 total desc (ties broken by slug for determinism).
-const ranked = [...contractors].sort((a, b) => {
+const ranked = [...mergedContractors].sort((a, b) => {
   const ta = yearsBy.get(a.recipient_id)?.["2025"] ?? 0;
   const tb = yearsBy.get(b.recipient_id)?.["2025"] ?? 0;
   if (tb !== ta) return tb - ta;

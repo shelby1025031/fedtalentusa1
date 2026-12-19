@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | FedTalentUSA",
   },
   description:
-    "Rankings and profiles of the 1,000 largest U.S. federal contractors by actual contract obligations from USAspending.gov — agency, state, industry and award breakdowns for every company.",
+    "Rankings and profiles of 988 U.S. federal contractors by actual contract obligations from USAspending.gov — agency, state, industry and award breakdowns for every company.",
   metadataBase: new URL("https://fedtalentusa.com"),
   alternates: {
     canonical: "https://fedtalentusa.com/",
@@ -102,7 +102,7 @@ function Footer() {
             <ul className="mt-2 space-y-1 text-sm text-slate-600">
               <li>
                 <Link href="/contractors" className="hover:text-blue-700">
-                  Top 1,000 Contractors
+                  Top Contractors
                 </Link>
               </li>
               <li>

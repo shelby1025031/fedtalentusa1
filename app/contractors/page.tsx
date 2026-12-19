@@ -3,14 +3,14 @@ import RankingTable from "../RankingTable";
 import { getIndex } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Top 1,000 Federal Contractors by FY2025 Contract Value",
+  title: "Top Federal Contractors by FY2025 Contract Value (988 Ranked)",
   description:
-    "The full ranking of the 1,000 largest U.S. federal contractors by FY2025 contract obligations from USAspending.gov — with headquarters state and top agency for every company.",
+    "The full ranking of 988 U.S. federal contractor profiles by FY2025 contract obligations from USAspending.gov — with headquarters state and top agency for every company.",
   alternates: { canonical: "https://fedtalentusa.com/contractors" },
   openGraph: {
-    title: "Top 1,000 Federal Contractors by FY2025 Contract Value | FedTalentUSA",
+    title: "Top Federal Contractors by FY2025 Contract Value | FedTalentUSA",
     description:
-      "The full ranking of the 1,000 largest U.S. federal contractors by FY2025 contract obligations from USAspending.gov.",
+      "The full ranking of 988 U.S. federal contractor profiles by FY2025 contract obligations from USAspending.gov.",
     url: "https://fedtalentusa.com/contractors",
     siteName: "FedTalentUSA",
     type: "website",
@@ -36,7 +36,7 @@ export default async function ContractorsPage() {
         / <span className="text-slate-800">Contractors</span>
       </nav>
       <h1 className="mt-3 text-3xl font-bold text-slate-900">
-        Top 1,000 federal contractors by FY2025 contract value
+        Top {index.length.toLocaleString("en-US")} federal contractors by FY2025 contract value
       </h1>
       <p className="mt-3 max-w-3xl text-slate-600">
         Every company below is ranked by its total federal contract obligations

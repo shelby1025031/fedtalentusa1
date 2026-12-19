@@ -40,7 +40,7 @@ export default function RootOgImage() {
             Top Federal Contractors, Ranked by Real Contract Data
           </span>
           <span style={{ fontSize: 26, color: "#94a3b8" }}>
-            1,000 largest U.S. federal contractors · FY2025 obligations ·
+            988 U.S. federal contractor profiles · FY2025 obligations ·
             USAspending.gov
           </span>
         </div>

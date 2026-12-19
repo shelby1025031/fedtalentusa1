@@ -40,7 +40,7 @@ export default function TermsPage() {
 
       <h2 className="mt-8 text-xl font-bold text-slate-900">The service</h2>
       <p className="mt-3 leading-relaxed text-slate-700">
-        FedTalentUSA publishes free rankings and profiles of the 1,000
+        FedTalentUSA publishes free rankings and profiles of the 988
         largest U.S. federal contractors by FY2025 contract obligations,
         built from public data on USAspending.gov. There are no user
         accounts, no sign-in, and no paid features.
@@ -63,7 +63,7 @@ export default function TermsPage() {
       <p className="mt-3 leading-relaxed text-slate-700">
         Figures come from USAspending.gov records as reported by federal
         agencies and may be revised by those agencies over time. Rankings
-        cover the top 1,000 contractors by FY2025 obligations; smaller
+        cover the 988 contractor profiles ranked here by FY2025 obligations; smaller
         contractors are not profiled. See our{" "}
         <a href="/disclaimer" className="text-blue-700 hover:underline">
           Disclaimer

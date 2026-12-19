@@ -35,7 +35,7 @@ export default function FaqPage() {
         What is FedTalentUSA?
       </h2>
       <p className="mt-3 leading-relaxed text-slate-700">
-        FedTalentUSA ranks the 1,000 largest contractors to the United States
+        FedTalentUSA ranks 988 contractor profiles covering the largest contractors to the United States
         federal government by actual contract obligations. For every company
         we show a three-year trend, the agencies, states and industries
         behind its contracts, and a selection of its individual awards.
@@ -102,7 +102,7 @@ export default function FaqPage() {
         Why is a company not listed?
       </h2>
       <p className="mt-3 leading-relaxed text-slate-700">
-        Rankings cover only the top 1,000 contractors by FY2025 obligations.
+        Rankings cover only the 988 contractor profiles ranked here by FY2025 obligations.
         Smaller contractors are not profiled, even if they hold federal
         contracts.
       </p>

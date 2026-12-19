@@ -25,7 +25,7 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "top-federal-contractors",
     title: "Top Federal Contractors: The FY2025 Ranking by Real Contract Data",
     excerpt:
-      "The 1,000 largest U.S. federal contractors by FY2025 contract obligations — Lockheed Martin leads at $64.73 billion, the top 1,000 total $554.25 billion, and the Department of Defense accounts for 61.5% of it.",
+      "The largest U.S. federal contractors by FY2025 contract obligations — Lockheed Martin leads the 988-profile ranking, the ranked total is $554.25 billion, and the Department of Defense accounts for 61.5% of it.",
     datePublished: "2026-10-27",
     dateModified: "2026-10-27",
     readingMinutes: 13,
@@ -34,12 +34,12 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Who is the largest federal contractor in FY2025?",
         answer:
-          "Lockheed Martin Corp, with $64,725,692,748 in FY2025 federal contract obligations — rank #1 of 1,000 in the FedTalentUSA ranking. About 98.8% of its FY2025 total came from the Department of Defense.",
+          "Lockheed Martin, ranked #1 of 988 in the FedTalentUSA ranking, with its USAspending recipient records rolled up into one profile. The overwhelming majority of its FY2025 total came from the Department of Defense.",
       },
       {
-        question: "How much did the top 1,000 federal contractors win in FY2025?",
+        question: "How much did the ranked federal contractors win in FY2025?",
         answer:
-          "Combined, the 1,000 companies in this ranking recorded $554,248,039,929 in FY2025 contract obligations. The smallest company in the ranking, Analex Corporation at rank #1,000, recorded $48,186,676.",
+          "Combined, the 988 profiles in this ranking — built from the 1,000 largest USAspending recipient records — recorded $554,248,039,929 in FY2025 contract obligations.",
       },
       {
         question: "What does a contractor's total actually measure?",
@@ -54,7 +54,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Which agency spends the most with contractors?",
         answer:
-          "The Department of Defense, by a wide margin: $340,858,883,451 in FY2025 agency splits across the top 1,000, or 61.5% of the ranking's total. The Department of Veterans Affairs is second at $65,636,548,574 (11.8%), followed by the Department of Energy at $46,354,495,604 (8.4%).",
+          "The Department of Defense, by a wide margin: $340,858,883,451 in FY2025 agency splits across the ranking, or 61.5% of the ranking's total. The Department of Veterans Affairs is second at $65,636,548,574 (11.8%), followed by the Department of Energy at $46,354,495,604 (8.4%).",
       },
       {
         question: "Which state gets the most federal contract work?",
@@ -69,7 +69,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "How is this ranking different from the Washington Technology Top 100?",
         answer:
-          "Washington Technology ranks 100 companies in its IT, systems integration and telecom scope, with one total per company. This ranking covers 1,000 companies across every contract type, with a three-year trend, agency, state, NAICS and PSC splits, and individual awards for every company.",
+          "Washington Technology ranks 100 companies in its IT, systems integration and telecom scope, with one total per company. This ranking covers 988 contractor profiles across every contract type, with a three-year trend, agency, state, NAICS and PSC splits, and individual awards for every company.",
       },
     ],
   },
@@ -106,12 +106,12 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "Which agency awards the most contracts?",
         answer:
-          "The Department of Defense, by a wide margin: $340.86 billion in FY2025 agency splits across the top 1,000 contractors, or 61.5% of that set's $554.25 billion total. The Department of Veterans Affairs is second at $65.64 billion (11.8%), followed by the Department of Energy at $46.35 billion (8.4%).",
+          "The Department of Defense, by a wide margin: $340.86 billion in FY2025 agency splits across the ranked contractors, or 61.5% of that set's $554.25 billion total. The Department of Veterans Affairs is second at $65.64 billion (11.8%), followed by the Department of Energy at $46.35 billion (8.4%).",
       },
       {
-        question: "How much did the top 1,000 federal contractors win in FY2025?",
+        question: "How much did the ranked federal contractors win in FY2025?",
         answer:
-          "Combined, the 1,000 companies in the FedTalentUSA ranking recorded $554,248,039,929 in FY2025 prime contract obligations. The top 10 alone account for about $198 billion, or roughly 36% of that total — and the top 10 agencies account for about 96% of it.",
+          "Combined, the 988 profiles in the FedTalentUSA ranking recorded $554,248,039,929 in FY2025 prime contract obligations, and the top 10 agencies account for about 96% of it.",
       },
       {
         question: "Where is most federal contract work performed?",
@@ -210,7 +210,7 @@ export const blogPosts: BlogPostMeta[] = [
       {
         question: "How can I track HII and other MUSV winners on FedTalentUSA?",
         answer:
-          "HII is ranked #7 of 1,000 in the FedTalentUSA FY2025 ranking, with $10,934,408,068 in FY2025 federal contract obligations, almost all of it from the Department of Defense. Its full agency, state and industry breakdown is on its contractor page, and the Contractor Finder tool lets you filter the top 1,000 by agency, state and industry.",
+          "HII is ranked in the top 10 of the FedTalentUSA FY2025 ranking, with $10,934,408,068 in FY2025 federal contract obligations, almost all of it from the Department of Defense. Its full agency, state and industry breakdown is on its contractor page, and the Contractor Finder tool lets you filter the ranking by agency, state and industry.",
       },
     ],
   },
@@ -322,7 +322,7 @@ export const blogPosts: BlogPostMeta[] = [
     slug: "nasa-clps-2-lunar-delivery-contracts",
     title: "NASA CLPS 2: The $10B Moon Delivery Framework — Who's In, What's Funded, and What It Means for Federal Contractors",
     excerpt:
-      "NASA has named eight vendors for CLPS 2, a 10-year Moon delivery framework with a $10 billion ceiling — but only $94 million is funded so far, to Blue Origin for the nuclear-powered PROMISE rover. Five of the eight vendors are already in FedTalentUSA's Top 1,000 federal contractors.",
+      "NASA has named eight vendors for CLPS 2, a 10-year Moon delivery framework with a $10 billion ceiling — but only $94 million is funded so far, to Blue Origin for the nuclear-powered PROMISE rover. Five of the eight vendors are already in FedTalentUSA's federal contractor ranking.",
     datePublished: "2026-11-08",
     dateModified: "2026-11-08",
     readingMinutes: 11,
@@ -349,9 +349,9 @@ export const blogPosts: BlogPostMeta[] = [
           "It is an option, not the current ceiling. Voyager Technologies' release states the base CLPS 2 contract runs through 2036 under a $10 billion ceiling, with an option to extend to 2041 that would raise the ceiling to $15 billion. Unless that option is exercised, $10 billion is the ceiling.",
       },
       {
-        question: "Which CLPS 2 vendors are in FedTalentUSA's Top 1,000 federal contractors?",
+        question: "Which CLPS 2 vendors are in FedTalentUSA's federal contractor ranking?",
         answer:
-          "Five of the eight: Lockheed Martin Corp at #1 ($64,725,692,748 in FY2025), Northrop Grumman Corporation at #8 ($9,763,138,991), Space Exploration Technologies Corp. (SpaceX) at #30 ($3,009,914,691), Firefly Aerospace Inc. at #531 ($115,033,988), and Blue Origin, LLC at #584 ($106,054,852). Intuitive Machines, iSpace US, and Voyager Technologies are not in the Top 1,000. Lockheed Martin Space and Northrop Grumman Space Systems are divisions — the ranking lists their parent families.",
+          "Five of the eight: Lockheed Martin (ranked #1), Northrop Grumman Corporation, Space Exploration Technologies Corp. (SpaceX), Firefly Aerospace Inc., and Blue Origin, LLC. Intuitive Machines, iSpace US, and Voyager Technologies are not in the ranking. Lockheed Martin Space and Northrop Grumman Space Systems are divisions — the ranking lists their parent companies.",
       },
       {
         question: "What is the PROMISE rover?",

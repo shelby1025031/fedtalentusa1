@@ -166,7 +166,7 @@ export default async function CompanyNaicsLookupPage({
             to the government in FY2025.
           </li>
           <li>
-            Coverage is the site&apos;s Top 1,000 contractor records only —
+            Coverage is the site&apos;s 988 ranked contractor profiles only —
             not the whole SAM database. Companies outside it return no
             match.
           </li>
@@ -325,7 +325,7 @@ export default async function CompanyNaicsLookupPage({
           {matches.length === 0 ? (
             <div className="mt-3 rounded-lg border border-slate-200 p-5 text-sm text-slate-700">
               <p>
-                This lookup covers the site&apos;s Top 1,000 contractor
+                This lookup covers the site&apos;s 988 ranked contractor
                 records only. If the company is smaller than that, or if
                 you searched a subsidiary or brand name, it will not
                 appear here.
@@ -397,7 +397,7 @@ export default async function CompanyNaicsLookupPage({
             541513 Computer Facilities Management Services ($240,783,930)
             — ten codes in all. Its top buying agency in FY2025 was the
             Department of State ($363,774,985). That is the kind of answer
-            this lookup gives for any company in the Top 1,000.
+            this lookup gives for any company in the ranking.
           </p>
           <p className="mt-2 text-sm">
             <Link
@@ -474,7 +474,7 @@ export default async function CompanyNaicsLookupPage({
                 Why is there no result for my company?
               </p>
               <p className="mt-1">
-                Either it is outside the Top 1,000 contractor records this
+                Either it is outside the 988 ranked contractor profiles this
                 site covers, or you searched a subsidiary or brand name.
                 Try the parent company&apos;s legal name as it appears on
                 federal contracts.
