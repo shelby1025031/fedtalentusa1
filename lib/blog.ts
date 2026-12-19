@@ -625,6 +625,68 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "sam-gov-registration",
+    title: "SAM Registration Step by Step: How to Register in SAM.gov and Get Your UEI and CAGE Code (2026 Guide)",
+    excerpt:
+      "SAM registration explained from SAM.gov, GSA, and FAR sources: entity validation, how the UEI and CAGE code are assigned, the 10-business-day activation timeline, TIN-match failures, the free-registration scam warning, and the 365-day renewal rule.",
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    readingMinutes: 12,
+    tags: ["SAM.gov Registration", "Government Contracts", "How-To Guides", "Small Business Contracting"],
+    faqs: [
+      {
+        question: "How much does SAM registration cost?",
+        answer:
+          "Nothing. SAM.gov is free to use: there is no charge to get a Unique Entity ID, register your entity, or maintain the registration. GSA warns that any email or website asking for money to register, renew, or fix errors is not a government message, no matter how official it looks. Third-party firms may offer to help for a fee, but that is optional and they are not affiliated with the government.",
+      },
+      {
+        question: "What is a CAGE code, and how do I get one?",
+        answer:
+          "A CAGE code is a five-character identifier assigned by the Defense Logistics Agency (DLA) that identifies your entity at a specific physical location. If you are located in the United States and do not already have one, you do not apply for it separately: answer No to the CAGE question in SAM.gov, submit your registration, and DLA assigns the code as part of the SAM registration process. Entities outside the U.S. need an NCAGE code before starting SAM registration.",
+      },
+      {
+        question: "What is a Unique Entity Identifier (UEI)?",
+        answer:
+          "The Unique Entity ID, or UEI, is the 12-character alphanumeric identifier SAM.gov assigns to your entity. It replaced the DUNS number as the federal government's authoritative entity identifier on April 4, 2022, and it is generated inside SAM.gov itself, not by a private company. You receive it during entity validation, before you finish the rest of the registration.",
+      },
+      {
+        question: "How long does SAM.gov registration take to become active?",
+        answer:
+          "Allow at least ten business days after you submit for the registration to become active. That window covers the external checks: IRS validation of your taxpayer name and TIN, which the Federal Service Desk puts at two to five business days for new and updated records, and DLA CAGE validation. If entity validation needs documents first, or a check fails, the total time is longer.",
+      },
+      {
+        question: "How often do I have to renew my SAM registration?",
+        answer:
+          "Every 365 days. An active registration stays active for 365 days from the date you submitted it for processing, and the Federal Service Desk recommends starting renewal 45 to 60 days before expiration so validation problems do not push you past the deadline. Entity administrators get alerts at 60, 30, and 15 days before expiration.",
+      },
+      {
+        question: "What happens if my SAM registration expires?",
+        answer:
+          "It becomes inactive, and you are no longer eligible to receive contract awards or certain payments until it is active again. There is no penalty fee for an expired registration, but FAR 52.204-7 requires you to be registered when you submit an offer and at time of award, and FAR 52.204-13 requires maintaining registration during performance through final payment. An expired registration during performance can also stop some payments.",
+      },
+      {
+        question: "Do I need a UEI only, or a full SAM registration?",
+        answer:
+          "If you want to bid on federal contracts or apply for federal assistance as a prime, you need the full registration. A Unique Entity ID only, which needs just your legal business name and physical address and does not expire, is for entities that only report as sub-awardees or subcontractors. With a UEI only you cannot apply directly for federal awards.",
+      },
+      {
+        question: "Why did my entity validation fail in SAM.gov?",
+        answer:
+          "Usually because the legal business name or physical address you entered does not match the records the entity validation service checks, or no match is found at all. SAM.gov then asks you to submit documentation proving your legal business name, physical address, start year, and state of incorporation. A post office box cannot be your physical address, and a name that differs from your formation documents is a common trigger.",
+      },
+      {
+        question: "Why did my TIN validation fail?",
+        answer:
+          "The IRS could not match the taxpayer name and TIN combination you entered against its files. The taxpayer name may differ from your legal business name, especially for sole proprietors, and commas and periods should be omitted. If your EIN or taxpayer name is new or recently updated, wait five weeks from the IRS letter before registering, because the new record must reach the IRS Master File first.",
+      },
+      {
+        question: "Can someone else register my business in SAM.gov for me?",
+        answer:
+          "A service provider can help you prepare, but since March 3, 2023 the Entity Administrator role can only be held by an employee, officer, or board member of your organization, and GSA policy prohibits using another person's email address and password to access SAM.gov. Keep control of the administrator account inside your own organization, and never pay anyone who claims a fee is required to register or renew.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
