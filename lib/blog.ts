@@ -687,6 +687,20 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "fy2027-ndaa-senate-cloture-fails",
+    title:
+      "FY2027 NDAA Fails Senate Cloture 56–42: What Federal Contractors Should Watch Before December 31",
+    excerpt:
+      "The Senate rejected cloture on the FY2027 NDAA 56–42 on December 20, four days after the House rejected its version 205–216. Funding continues under the CR through March 19, 2027 — but bonus authorities expire December 31 and the 65-year streak is on the verge of breaking. Here is what stops, what slips, and what does not change for contractors.",
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    readingMinutes: 9,
+    tags: ["NDAA", "Federal Contracts", "Policy News", "Continuing Resolution"],
+    faqs: [
+    ],
+  },
+
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {

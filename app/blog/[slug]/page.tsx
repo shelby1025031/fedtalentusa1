@@ -15,6 +15,7 @@ import SewipContractContent from "@/lib/blog/posts/sewip-contract";
 import HowToGetOnOasisPlusContent from "@/lib/blog/posts/how-to-get-on-oasis-plus";
 import ContinuingResolutionMarch2027Content from "@/lib/blog/posts/continuing-resolution-2026";
 import SamGovRegistrationContent from "@/lib/blog/posts/sam-gov-registration";
+import Fy2027NdaaSenateClotureFailsContent from "@/lib/blog/posts/fy2027-ndaa-senate-cloture-fails";
 
 export const dynamicParams = false;
 
@@ -32,6 +33,7 @@ const COMPONENTS: Record<string, React.ComponentType> = {
   "how-to-get-on-oasis-plus": HowToGetOnOasisPlusContent,
   "continuing-resolution-2026": ContinuingResolutionMarch2027Content,
   "sam-gov-registration": SamGovRegistrationContent,
+  "fy2027-ndaa-senate-cloture-fails": Fy2027NdaaSenateClotureFailsContent,
 };
 
 export async function generateStaticParams() {
