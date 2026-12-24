@@ -701,6 +701,54 @@ export const blogPosts: BlogPostMeta[] = [
     ],
   },
 
+  {
+    slug: "dod-printed-circuit-board-ban-2027",
+    title:
+      "DoD Bans Covered Printed Circuit Boards From China, Russia, Iran and North Korea Starting January 1, 2027",
+    excerpt:
+      "Class Deviation 2027-O0003 puts new clause 252.240-7990 into DoD solicitations and contracts from January 1, 2027: covered printed circuit boards fabricated or manufactured in or by China, Russia, Iran, or North Korea are barred, commercial buys and subcontracts included. Who must audit their supply chain now, what counts as a covered board, and the waiver and existing-contract questions the deviation leaves open.",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    readingMinutes: 10,
+    tags: ["DFARS", "Federal Contracts", "Policy News", "Supply Chain"],
+    faqs: [
+      {
+        question: "What exactly is banned from January 1, 2027?",
+        answer:
+          "Covered printed circuit boards — partially manufactured, complete bare, or fully or partially assembled — that the new clause bars when fabricated or manufactured in or by a covered country: China, Russia, Iran, or North Korea. The ban is not on every circuit board. A board is covered only if it is a specified type — a component of an electronic device that facilitates routing, connecting, transmitting, or securing data and is commonly connected to a network — and it either performs a mission-critical function in a non-commercial product or service, or is a component of a defense security system or another system identified as national security sensitive in the contract. The Secretary can also specify additional end items, goods, or products as specified types by rule, but only after final regulations issued with at least 12 months of notice and comment (10 U.S.C. 4873(c)(6)(B) and (d)(2)).",
+      },
+      {
+        question: "Which clause will appear in my DoD contract?",
+        answer:
+          "Class Deviation 2027-O0003, signed December 22, 2026, prescribes new clause 252.240-7990, Restrictions on Printed Circuit Boards (DEC 2026) (DEVIATION 2027-O0003), for solicitations and contracts at or above the micro-purchase threshold ($15,000 for most buys under FAR 2.101), including commercial products and commercial services, unless a waiver or exception applies. The clause must also be flowed down into all subcontracts exceeding the micro-purchase threshold, including commercial products and commercial services. Note the wording differs: at or above at prime level, exceeding in flowdown.",
+      },
+      {
+        question: "Does this apply to commercial and COTS items?",
+        answer:
+          "Commercial status alone does not settle it. The mission-critical test does not reach a commercial product or service in its own right, but a board inside a commercial component can still be covered if it performs a mission-critical function in the larger non-commercial product, or if it is a component of a defense security system or a designated national-security-sensitive system. The deviation lists no general commercial-item or COTS exception, and the clause is expressly required in commercial contracts at or above the micro-purchase threshold and subcontracts exceeding it. The statute does allow a future exception pathway: under 4873(d)(1) the Secretary may issue rules exempting commercial products, commercial services, and COTS items where the contractor meets minimum security requirements and either agrees contractually to protect the item or has adopted trusted supply-chain procedures — but no such rule is in this deviation.",
+      },
+      {
+        question: "My product is assembled in the United States. Am I clear?",
+        answer:
+          "Not by that fact alone. The test attaches to where the board was fabricated or manufactured, and by whom — not where the finished product was assembled. A U.S.-assembled system containing a covered board fabricated in a covered country is still a problem. You need the bare-board fabrication site and the board assembly site, by part number, from your suppliers and their suppliers.",
+      },
+      {
+        question: "Is there a waiver or certification process?",
+        answer:
+          "The statute allows the Secretary of Defense to waive the ban only in writing, after finding no significant national security concerns about counterfeiting, quality, or unauthorized access, that the waiver is required to support national security, and that a covered board of satisfactory quality and sufficient quantity, in the required form, cannot be procured as and when needed from nations other than a covered nation at reasonable cost, excluding comparisons with non-market economies — with notice to the congressional armed services committees within 10 days. The December 22 deviation itself describes no waiver-request or certification process. DoD's July 2026 advance notice floated an Independent Hardware Assurance Framework built on ISO/IEC 20243, IPC-1782 traceability, and IPC-1791 trusted assembly, but that is a proposal, not an adopted rule.",
+      },
+      {
+        question: "What is excluded from the ban?",
+        answer:
+          "Three things, on the texts as written. Acquisitions below the micro-purchase threshold are outside the statute, and the clause is prescribed only at or above that threshold ($15,000 for most buys). Routine administrative systems — payroll, finance, logistics, personnel management — are carved out of the defense-security-system definition. And both the statute's rule of construction, 4873(f), and paragraph (c) of the clause protect contracting with an entity that connects to a third party's facilities for backhaul, roaming, or interconnection, and equipment or services that do not route or redirect user data traffic or permit visibility into user data — within anti-circumvention limits. Everything else turns on whether the board is a covered board.",
+      },
+      {
+        question: "What about contracts I already hold?",
+        answer:
+          "That is one of the open questions. The clause is prescribed for solicitations and contracts from January 1, 2027, and the deviation gives no instruction on modifying existing contracts. The statute also says it applies only to contracts entered into after a final implementing rule is issued, and a class deviation is not a final rule — the memo does not address that language. Ask your contracting officer, in writing, how your existing awards will be treated, and raise the timing question with counsel before award rather than after delivery.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
