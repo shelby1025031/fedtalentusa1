@@ -749,6 +749,48 @@ export const blogPosts: BlogPostMeta[] = [
       },
     ],
   },
+  {
+    slug: "trump-offshoring-memo-federal-contractors",
+    title: "Trump Orders 90-Day Review of Federal Contractor Offshoring",
+    excerpt:
+      "Trump's Dec 24, 2026 memo imposes no offshoring ban or FAR clause today. It starts 45- and 90-day reviews that could lead to contractor restrictions.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readingMinutes: 8,
+    tags: ["Federal Contracts", "Policy News", "Supply Chain"],
+    faqs: [
+      {
+        question: "Does the memorandum ban offshoring by federal contractors?",
+        answer:
+          "No. The December 24, 2026 memorandum orders two assessments and recommendations. It changes no rule, adds no contract clause, sets no threshold, and its Section 4(c) states it does not create any right or benefit enforceable at law or in equity. Any restriction would require a later step, such as the executive order Section 3 mentions as a possible recommendation.",
+      },
+      {
+        question: "What exactly does Section 3 order, and by when?",
+        answer:
+          "Within 90 days of the memorandum, the Assistant to the President for Domestic Policy, consulting the OMB Director and the CEA Chairman, must assess the effects of offshoring on the economy and efficiency of federal procurement and the extent to which the President's authorities under the Federal Property and Administrative Services Act of 1949 (40 U.S.C. 101 et seq.) may be exercised to discourage or prohibit offshoring by federal contractors and subcontractors, then submit recommendations including, as warranted, an executive order. Counting 90 days from December 24, 2026 gives March 24, 2027 \u2014 that date is our calculation; the memo prints only the 90-day count.",
+      },
+      {
+        question: "Who is most exposed if an executive order follows?",
+        answer:
+          "On the memo's own description, vendors performing white-collar functions offshore: call centers, routine IT services, and entire accounting, finance, and engineering departments, whether through their own overseas Global Capability Centers, foreign subsidiaries, third-party contractors, or subcontractors. Section 3 expressly reaches subcontractors, not only primes. The memo names no contract type, agency, or country, so exposure cannot be narrowed further from the text.",
+      },
+      {
+        question: "Does this affect contracts I already hold?",
+        answer:
+          "Not by itself. The memorandum says nothing about existing contracts, and it imposes no requirement on any contractor today. Whether a future executive order or clause would reach existing awards, only new solicitations, or options and extensions is one of the open questions the 90-day review would have to answer.",
+      },
+      {
+        question: "What is the 45-day assessment?",
+        answer:
+          "Section 2 directs the CEA Chairman, consulting the Secretaries of Commerce and Labor and the Assistant to the President for Economic Policy, to assess within 45 days the extent, causes, and economic consequences of white-collar offshoring through third-party contractors, foreign subsidiaries, or other arrangements, identify the most-affected industries and occupations, and estimate employment and wage losses to the extent practicable. Counting from December 24, 2026, that falls on February 7, 2027 by our calculation. The memo does not say the assessment will be published.",
+      },
+      {
+        question: "What should a vendor do now?",
+        answer:
+          "Nothing is required by the memorandum. The practical step is inventory: map where work under your federal contracts is actually performed, by function, country, and entity, including subcontractor tiers and any offshore back-office support behind a U.S.-facing team. If recommendations turn into an executive order or clause in 2027, that map is what determines your exposure and your pricing options.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPostMeta | undefined {
